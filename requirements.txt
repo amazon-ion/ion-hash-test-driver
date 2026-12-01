@@ -1,4 +1,4 @@
-amazon.ion==0.5.0
+amazon.ion==0.16.0
 docopt==0.6.2
 py==1.10.0
 six==1.10.0

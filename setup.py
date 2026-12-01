@@ -22,7 +22,7 @@ from setuptools import setup, find_packages
 
 setup(
     name='ionhashtest',
-    version='0.1.0-SNAPSHOT',
+    version='0.1.0.dev0',
     description='A cross-implementation test driver for Amazon Ion Hash',
     url='https://github.com/amzn/ion-hash-test-driver',
     author='Amazon Ion Team',
